@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Menu – LE CM CAFE</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            .menu-section-title {
+                font-family: 'Playfair Display', serif;
+                font-size: 2.2rem;
+                color: #c9185c;
+                text-align: center;
+                margin: 40px 0 25px;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+            }
+            .menu-subsection {
+                margin-bottom: 35px;
+            }
+            .menu-subsection h3 {
+                font-family: 'Playfair Display', serif;
+                font-size: 1.6rem;
+                color: #4a6fa5;
+                margin-bottom: 15px;
+                text-transform: uppercase;
+            }
+            .menu-item {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                padding: 8px 0;
+                border-bottom: 1px dotted rgba(255,255,255,0.3);
+            }
+            .menu-item-name {
+                font-weight: 600;
+                color: #fff;
+                flex: 1;
+            }
+            .menu-item-description {
+                font-size: 0.9rem;
+                font-style: italic;
+                color: #ffd7a3;
+                margin-left: 10px;
+                flex: 2;
+            }
+            .menu-item-price {
+                font-weight: 700;
+                color: #ffc107;
+                margin-left: 15px;
+                white-space: nowrap;
+            }
+            .menu-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+                max-width: 1400px;
+                margin: 0 auto;
+            }
+            @media (max-width: 992px) {
+                .menu-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            .happy-hours-banner {
+                background: linear-gradient(135deg, #c9185c, #8b0a3d);
+                color: white;
+                padding: 30px;
+                text-align: center;
+                border-radius: 15px;
+                margin: 30px 0;
+                box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+            }
+            .happy-hours-banner h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: 2.5rem;
+                margin-bottom: 10px;
+            }
+            .happy-hours-banner .time {
+                font-size: 1.5rem;
+                font-weight: 600;
+                margin-bottom: 15px;
+            }
+            .happy-hours-banner .offer {
+                font-size: 1.8rem;
+                font-weight: 700;
+                color: #ffd700;
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- NAVIGATION -->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container-fluid">
+                <div class="dropdown">
+                    <button
+                        class="btn btn-menu dropdown-toggle"
+                        type="button"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        ☰
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="index.html">🏠 Accueil</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="menu.html">🍽️ Menu</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="galerie.html">📸 Galerie</a>
+                        </li>
+                    </ul>
+                </div>
+                <a
+                    class="navbar-brand position-absolute start-50 translate-middle-x"
+                    href="index.html">
+                    <img src="logo_cm_cafe.png" alt="Le CM CAFE" width="78px" height="78px">
+                </a>
+                <button class="button">
+                    Réservations
+                </button>
+            </div>
+        </nav>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+            <!-- Section d'introduction du menu -->
+            <section class="intro-menu">
+                <div class="container text-center">
+                    <h1 class="intro-title">À LA CARTE</h1>
+                    <p class="intro-description">
+                        Cuisine traditionnelle française, généreuse<br>
+                        Produits frais et ambiance conviviale<br>
+                        <strong>OUVERT 7/7 DE 6H30 À 1H00</strong>
+                    </p>
+                </div>
+            </section>
+
+            <!-- HAPPY HOURS -->
+            <div class="container">
+                <div class="happy-hours-banner">
+                    <h2>🍹 Happy Hours 🍹</h2>
+                    <div class="time">16H - 00H</div>
+                    <div class="offer">PINTE 5€ / COCKTAIL 6€</div>
+                </div>
+            </div>
+
+            <!-- Menu détaillé -->
+            <section class="section">
+                <div class="menu-wrapper">
+                    <div class="menu-grid">
+                        <!-- COLONNE GAUCHE -->
+                        <div>
+                            <!-- ENTRÉES -->
+                            <h2 class="menu-section-title">ENTRÉES / Starters</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade de gésiers</span>
+                                    <span class="menu-item-description">Gizzard salad</span>
+                                    <span class="menu-item-price">7.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Nems de poulet, sauce sriracha</span>
+                                    <span class="menu-item-description">Chicken nems, Sriracha sauce</span>
+                                    <span class="menu-item-price">—</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Calamars à la romaine</span>
+                                    <span class="menu-item-description">Roman-style calamari</span>
+                                    <span class="menu-item-price">—</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Filet de hareng aux pommes tièdes</span>
+                                    <span class="menu-item-description">Herring fillet with warm potatoes</span>
+                                    <span class="menu-item-price">—</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Assiette de charcuterie</span>
+                                    <span class="menu-item-description">Charcuterie board</span>
+                                    <span class="menu-item-price">—</span>
+                                </div>
+                            </div>
+
+                            <!-- CROQUES -->
+                            <h2 class="menu-section-title">CROQUES</h2>
+                            <div class="menu-subsection">
+                                <p style="text-align: center; color: #ffd7a3; font-style: italic; margin-bottom: 15px;">
+                                    Servis avec frites et salade / Served with fries and salad
+                                </p>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Croque-Monsieur</span>
+                                    <span class="menu-item-price">14.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Croque-Madame</span>
+                                    <span class="menu-item-price">15.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Croque Norvégien</span>
+                                    <span class="menu-item-description">Norwegian Croque (Smoked Salmon)</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Croque chèvre au miel</span>
+                                    <span class="menu-item-description">Goat Cheese & Honey Croque</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Croque végétarien</span>
+                                    <span class="menu-item-description">Vegetable Croque</span>
+                                    <span class="menu-item-price">14.5</span>
+                                </div>
+                            </div>
+
+                            <!-- OMELETTES -->
+                            <h2 class="menu-section-title">NOS OMELETTES</h2>
+                            <div class="menu-subsection">
+                                <p style="text-align: center; color: #ffd7a3; font-style: italic; margin-bottom: 15px;">
+                                    Servies avec frites et salade
+                                </p>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Omelettes nature</span>
+                                    <span class="menu-item-description">Plain omelette</span>
+                                    <span class="menu-item-price">13.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Omelettes jambon</span>
+                                    <span class="menu-item-description">Ham omelette</span>
+                                    <span class="menu-item-price">14.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Omelettes fromage</span>
+                                    <span class="menu-item-description">Ham & cheese omelette</span>
+                                    <span class="menu-item-price">15</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Omelettes mixte</span>
+                                    <span class="menu-item-description">Mixed omelette</span>
+                                    <span class="menu-item-price">15.5</span>
+                                </div>
+                            </div>
+
+                            <!-- PÂTES -->
+                            <h2 class="menu-section-title">NOS PÂTES</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Pâtes quatre fromages</span>
+                                    <span class="menu-item-description">Four-cheese pasta</span>
+                                    <span class="menu-item-price">13.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Pâtes carbonara</span>
+                                    <span class="menu-item-description">Carbonara pasta</span>
+                                    <span class="menu-item-price">15</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Pâtes au saumon</span>
+                                    <span class="menu-item-description">Salmon pasta</span>
+                                    <span class="menu-item-price">16.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Pâtes aux légumes grillés</span>
+                                    <span class="menu-item-description">Grilled vegetable pasta</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- COLONNE DROITE -->
+                        <div>
+                            <!-- SALADES COMPOSÉES -->
+                            <h2 class="menu-section-title">SALADES COMPOSÉES</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade végétarienne</span>
+                                    <span class="menu-item-price">14.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade norvégienne</span>
+                                    <span class="menu-item-price">17</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade auvergnate</span>
+                                    <span class="menu-item-price">17</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade chèvre chaud</span>
+                                    <span class="menu-item-price">17</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade landaise</span>
+                                    <span class="menu-item-price">17.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Salade César</span>
+                                    <span class="menu-item-price">17.5</span>
+                                </div>
+                            </div>
+
+                            <!-- BURGERS -->
+                            <h2 class="menu-section-title">BURGERS</h2>
+                            <div class="menu-subsection">
+                                <p style="text-align: center; color: #ffd7a3; font-style: italic; margin-bottom: 15px;">
+                                    Servis avec frites et salade / Served with fries and salad
+                                </p>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Classic Burger</span>
+                                    <span class="menu-item-description">Pain bio, steak haché, cheddar, sauce burger</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Burger végé</span>
+                                    <span class="menu-item-description">Pain bio, Galette de légumes, cheddar</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Chicken Burger</span>
+                                    <span class="menu-item-description">Pain bio, Poulet pané, salade, tomate</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Fish Burger</span>
+                                    <span class="menu-item-description">Pain bio, Galette de poisson, salade, tomate</span>
+                                    <span class="menu-item-price">16</span>
+                                </div>
+                            </div>
+
+                            <!-- NOS PLATS -->
+                            <h2 class="menu-section-title">NOS PLATS</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Entrecôte</span>
+                                    <span class="menu-item-description">Frites, salade, sauce béarnaise</span>
+                                    <span class="menu-item-price">22</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Pièces du boucher</span>
+                                    <span class="menu-item-description">Sauce au bleu, frites, salade</span>
+                                    <span class="menu-item-price">19</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Magret de canard</span>
+                                    <span class="menu-item-description">Sauce au poivre, pommes sautées</span>
+                                    <span class="menu-item-price">18</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Confit de canard</span>
+                                    <span class="menu-item-description">Pommes parladières, salade</span>
+                                    <span class="menu-item-price">18.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Andouillette 5A grillée</span>
+                                    <span class="menu-item-description">Sauce moutarde, frites</span>
+                                    <span class="menu-item-price">18</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Tartare de bœuf</span>
+                                    <span class="menu-item-description">180g, Frites, salade</span>
+                                    <span class="menu-item-price">17.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Carpaccio de bœuf</span>
+                                    <span class="menu-item-description">À l'huile d'olive, parmesan, frites, salade</span>
+                                    <span class="menu-item-price">18</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Poulet fermier rôti aux épices</span>
+                                    <span class="menu-item-description">Farm chicken roasted with its jus</span>
+                                    <span class="menu-item-price">17</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Pavé de saumon au beurre blanc</span>
+                                    <span class="menu-item-description">Salmon steak with white butter, riz</span>
+                                    <span class="menu-item-price">18</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Fish and Chips</span>
+                                    <span class="menu-item-description">Sauce tartare, frites, salade</span>
+                                    <span class="menu-item-price">17.5</span>
+                                </div>
+                            </div>
+
+                            <!-- PLANCHES -->
+                            <h2 class="menu-section-title">PLANCHES À PARTAGER</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Planche fromage</span>
+                                    <span class="menu-item-description">Cheese Board</span>
+                                    <span class="menu-item-price">16.0</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Planche charcuterie</span>
+                                    <span class="menu-item-description">Charcuterie Board</span>
+                                    <span class="menu-item-price">16.0</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Planche mixte</span>
+                                    <span class="menu-item-description">Mixed Board (Cheese & Charcuterie)</span>
+                                    <span class="menu-item-price">17.0</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Planche à tapas (20 pièces)</span>
+                                    <span class="menu-item-description">Tapas board</span>
+                                    <span class="menu-item-price">19.0</span>
+                                </div>
+                            </div>
+
+                            <!-- SANDWICHES & FROMAGE -->
+                            <h2 class="menu-section-title">SANDWICHES</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Fromage</span>
+                                    <span class="menu-item-description">Cheese</span>
+                                    <span class="menu-item-price">6.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Jambon</span>
+                                    <span class="menu-item-description">Ham</span>
+                                    <span class="menu-item-price">6.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Mixte</span>
+                                    <span class="menu-item-description">Ham & cheese</span>
+                                    <span class="menu-item-price">7.5</span>
+                                </div>
+                            </div>
+
+                            <!-- DESSERTS -->
+                            <h2 class="menu-section-title">LES DESSERTS</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Tarte du jour</span>
+                                    <span class="menu-item-description">Pie of the day</span>
+                                    <span class="menu-item-price">7</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Tiramisu</span>
+                                    <span class="menu-item-price">8</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Crème brûlée</span>
+                                    <span class="menu-item-description">Crème brûlée</span>
+                                    <span class="menu-item-price">8</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Crème caramel</span>
+                                    <span class="menu-item-description">Caramel cream</span>
+                                    <span class="menu-item-price">8</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Mousse au chocolat</span>
+                                    <span class="menu-item-description">Chocolate mousse</span>
+                                    <span class="menu-item-price">8</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Café ou thé gourmand</span>
+                                    <span class="menu-item-description">Gourmet coffee or tea</span>
+                                    <span class="menu-item-price">9.8</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Assiette de fromages</span>
+                                    <span class="menu-item-description">Cheese plate</span>
+                                    <span class="menu-item-price">7.5</span>
+                                </div>
+                            </div>
+
+                            <!-- GLACES -->
+                            <h2 class="menu-section-title">LES GLACES</h2>
+                            <div class="menu-subsection">
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Banana Split</span>
+                                    <span class="menu-item-price">9</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">Le Colonel</span>
+                                    <span class="menu-item-description">The Colonel</span>
+                                    <span class="menu-item-price">9.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">1 Boule</span>
+                                    <span class="menu-item-description">1 scoop</span>
+                                    <span class="menu-item-price">2.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">2 Boules</span>
+                                    <span class="menu-item-description">2 scoops</span>
+                                    <span class="menu-item-price">4.5</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="menu-item-name">3 Boules</span>
+                                    <span class="menu-item-description">3 scoops</span>
+                                    <span class="menu-item-price">6.5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FORMULES -->
+                    <div style="margin-top: 50px; text-align: center;">
+                        <h2 class="menu-section-title">FORMULES MIDI & SOIR</h2>
+                        <div style="color: #ffd7a3; font-size: 1.1rem; margin: 20px 0;">
+                            <p><strong>Plat du jour</strong> — 14.5€</p>
+                            <p><strong>Entrée + Plat ou Plat + Dessert</strong> — 19.9€</p>
+                            <p><strong>Entrée + Plat + Dessert</strong> — 23.5€</p>
+                        </div>
+                        <div style="margin-top: 30px; color: #fff;">
+                            <h3 style="color: #c9185c; font-family: 'Playfair Display', serif; font-size: 1.8rem;">FORMULE ENFANT</h3>
+                            <p style="font-size: 1.3rem; font-weight: 600;">12.9€</p>
+                            <p style="color: #ffd7a3;">Petit cheeseburger + Frites maison<br>
+                            + Verre de limonade + Mini-dessert</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-compact">
+                <div class="footer-col">
+                    <h3>Adresse</h3>
+                    <p>25 Rue de la Convention<br>
+                        <strong>75015 PARIS</strong>
+                    </p>
+                </div>
+                <div class="footer-col footer-map">
+                    <iframe
+                        width="240"
+                        height="140"
+                        style="border:0;"
+                        loading="lazy"
+                        allowfullscreen="allowfullscreen"
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d840.1835266972619!2d2.287580!3d48.847290!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e6710070fa38b9%3A0x8223652a6673c877!2sCM%20Caf%C3%A9!5e0!3m2!1sfr!2sfr!4v1713532000000"></iframe>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p>01.40.59.86.03<br>
+                        <strong>7j/7 · 6h30 – 1h00</strong>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2025 LE CM CAFÉ — Tous droits réservés</div>
+        </footer>
+
+        <!-- SCRIPTS -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
